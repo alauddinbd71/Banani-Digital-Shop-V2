@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://alauddinbd71.github.io/Banani-Digital-Shop-V2/landing-page.html">
+<title>Urgent Printing in Banani – Call Now | Banani Digital Shop</title>
+<meta name="description" content="Need printing done NOW? Banani Digital Shop — color printing, photo, lamination, CV — fast service in Banani Super Market. Call 01689-851306 instantly!">
+<meta name="robots" content="noindex">
+  <link rel="canonical" href="https://alauddinbd71.github.io/Banani-Digital-Shop-V2/landing-page.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E8001C;--dark:#0D0D0D;--accent:#FFD700;--white:#FFFFFF;--green:#00C850}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{font-family:'Hind Siliguri',sans-serif;background:var(--dark);color:var(--white);overflow-x:hidden}
+
+/* STICKY CALL - BIGGER ON LANDING PAGE */
+.sticky-call{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--red);padding:0}
+.sticky-inner{display:flex;align-items:stretch;min-height:56px}
+.sticky-brand{flex:1;display:flex;align-items:center;padding:0 16px;font-family:'Rajdhani',sans-serif;font-weight:700;font-size:16px}
+.sticky-call-btn{display:flex;align-items:center;gap:8px;background:var(--accent);color:var(--dark);font-family:'Rajdhani',sans-serif;font-weight:700;font-size:18px;padding:0 28px;text-decoration:none;letter-spacing:1px}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,215,0,0.7)}50%{box-shadow:0 0 0 10px rgba(255,215,0,0)}}
+.sticky-call-btn{animation:pulse 1.5s infinite}
+
+/* HERO */
+.hero{margin-top:56px;background:#0D0D0D;min-height:calc(100vh - 56px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 20px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center top, rgba(232,0,28,0.12) 0%, transparent 70%)}
+.urgency-bar{background:rgba(232,0,28,0.15);border:1px solid rgba(232,0,28,0.3);border-radius:30px;padding:8px 20px;font-size:13px;font-weight:600;letter-spacing:1px;color:var(--red);margin-bottom:24px;display:inline-flex;align-items:center;gap:8px}
+.urgency-bar span{animation:blink 1.2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}
+.hero h1{font-family:'Rajdhani',sans-serif;font-size:clamp(34px,6vw,68px);font-weight:700;line-height:1.05;max-width:800px;margin-bottom:20px}
+.hero h1 span{color:var(--red)}
+.hero h1 .acc{color:var(--accent)}
+.hero-sub{font-size:18px;color:#bbb;max-width:560px;margin-bottom:36px;line-height:1.6}
+.main-call-btn{display:inline-flex;align-items:center;gap:12px;background:var(--red);color:var(--white);font-family:'Rajdhani',sans-serif;font-weight:700;font-size:clamp(20px,4vw,28px);padding:20px 44px;border-radius:6px;text-decoration:none;letter-spacing:1px;margin-bottom:16px;transition:all 0.2s;box-shadow:0 0 40px rgba(232,0,28,0.3);animation:pulse 1.5s infinite}
+.main-call-btn:hover{background:#c00018;transform:translateY(-3px)}
+.wa-btn{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:var(--white);font-family:'Rajdhani',sans-serif;font-weight:700;font-size:18px;padding:14px 32px;border-radius:6px;text-decoration:none;letter-spacing:1px;margin-bottom:30px}
+.hero-note{font-size:14px;color:#666;margin-bottom:40px}
+.trust-bar{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+.t-item{display:flex;align-items:center;gap:6px;font-size:14px;color:#999}
+.t-item .icon{font-size:18px}
+
+/* SERVICES STRIP */
+.services-strip{background:rgba(255,255,255,0.02);border-top:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06);padding:40px 20px}
+.strip-inner{max-width:900px;margin:0 auto}
+.strip-title{font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;text-align:center;margin-bottom:24px;color:#ddd}
+.strip-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.strip-item{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:6px;padding:16px;text-align:center}
+.strip-item .icon{font-size:24px;margin-bottom:6px}
+.strip-item p{font-size:13px;color:#ccc;font-weight:500}
+
+/* URGENCY SECTION */
+.urgency-section{padding:60px 20px;text-align:center;background:linear-gradient(180deg,#0D0D0D,#0f0f1a,#0D0D0D)}
+.urgency-section h2{font-family:'Rajdhani',sans-serif;font-size:clamp(26px,4vw,42px);font-weight:700;margin-bottom:16px}
+.urgency-section h2 span{color:var(--red)}
+.urgency-section p{font-size:16px;color:#aaa;max-width:500px;margin:0 auto 30px;line-height:1.7}
+
+/* REVIEWS */
+.reviews-section{padding:60px 20px;background:#080808}
+.reviews-inner{max-width:900px;margin:0 auto}
+.reviews-inner h2{font-family:'Rajdhani',sans-serif;font-size:clamp(22px,4vw,36px);font-weight:700;text-align:center;margin-bottom:30px}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.r-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:6px;padding:20px}
+.r-stars{color:var(--accent);font-size:16px;margin-bottom:8px}
+.r-text{font-size:14px;color:#ccc;line-height:1.6;margin-bottom:10px}
+.r-author{font-family:'Rajdhani',sans-serif;font-size:13px;font-weight:600}
+
+/* LOCATION */
+.location-section{padding:50px 20px;background:rgba(232,0,28,0.06);border-top:1px solid rgba(232,0,28,0.15);text-align:center}
+.location-section h2{font-family:'Rajdhani',sans-serif;font-size:clamp(22px,4vw,34px);font-weight:700;margin-bottom:20px}
+.location-details{display:flex;flex-direction:column;gap:10px;align-items:center;margin-bottom:28px}
+.loc-row{display:flex;align-items:center;gap:8px;font-size:15px;color:#ccc}
+.loc-row .icon{color:var(--red);font-size:18px}
+
+/* BIG BOTTOM CTA */
+.bottom-cta{background:var(--red);padding:60px 20px;text-align:center}
+.bottom-cta h2{font-family:'Rajdhani',sans-serif;font-size:clamp(28px,5vw,50px);font-weight:700;margin-bottom:12px}
+.bottom-cta p{font-size:17px;opacity:0.9;margin-bottom:30px}
+.big-call-btn{display:inline-flex;align-items:center;gap:12px;background:var(--white);color:var(--red);font-family:'Rajdhani',sans-serif;font-weight:700;font-size:clamp(22px,4vw,32px);padding:20px 48px;border-radius:6px;text-decoration:none;letter-spacing:1px;transition:all 0.2s}
+.big-call-btn:hover{background:var(--accent);color:var(--dark)}
+
+footer{background:#050505;padding:20px;text-align:center;border-top:1px solid rgba(255,255,255,0.05)}
+footer p{font-size:12px;color:#444}
+footer a{color:#666;text-decoration:none}
+
+/* FLOATING CALL BOTTOM */
+.float-call{display:none;position:fixed;bottom:0;left:0;right:0;z-index:999;background:var(--red);padding:14px 20px;text-align:center}
+.float-call a{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--white);text-decoration:none;font-family:'Rajdhani',sans-serif;font-weight:700;font-size:22px;letter-spacing:1px}
+
+@media(max-width:600px){
+  .float-call{display:block}
+  .main-call-btn{font-size:20px;padding:16px 30px}
+  body{padding-bottom:60px}
+}
+</style>
+</head>
+<body>
+
+<!-- STICKY TOP CALL -->
+<div class="sticky-call">
+  <div class="sticky-inner">
+    <div class="sticky-brand">📍 Banani Digital Shop — Gate #09</div>
+    <a href="tel:+8801689851306" class="sticky-call-btn">📞 CALL NOW</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="urgency-bar"><span>🔴</span> Open Now · Closes 9 PM · Same-Day Service</div>
+  <h1>Printing <span>Done Fast</span> in<br><span class="acc">Banani, Dhaka</span></h1>
+  <p class="hero-sub">Color printing, photo printing, lamination, CV writing, scanning & more. Walk in or call ahead — your order is ready within minutes.</p>
+  <a href="tel:+8801689851306" class="main-call-btn">📞 Call: 01689-851306</a><br>
+  <a href="https://wa.me/8801689851306?text=Hi,%20ami%20printing%20service%20nite%20chai" class="wa-btn" target="_blank">💬 WhatsApp Order</a>
+  <p class="hero-note">📍 Shop #10, Gate #09, Banani Super Market · ⭐ 5.0 Google Rating</p>
+  <div class="trust-bar">
+    <div class="t-item"><span class="icon">⚡</span> Minutes Turnaround</div>
+    <div class="t-item"><span class="icon">💰</span> Affordable Prices</div>
+    <div class="t-item"><span class="icon">✅</span> Verified Business</div>
+    <div class="t-item"><span class="icon">👤</span> Expert Operator</div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<div class="services-strip">
+  <div class="strip-inner">
+    <div class="strip-title">What We Print & Do</div>
+    <div class="strip-grid">
+      <div class="strip-item"><div class="icon">🖨️</div><p>Color Printing</p></div>
+      <div class="strip-item"><div class="icon">⬛</div><p>B&W Printing</p></div>
+      <div class="strip-item"><div class="icon">📸</div><p>Photo Printing</p></div>
+      <div class="strip-item"><div class="icon">📄</div><p>CV Writing</p></div>
+      <div class="strip-item"><div class="icon">🔲</div><p>Lamination</p></div>
+      <div class="strip-item"><div class="icon">🔍</div><p>Scanning</p></div>
+      <div class="strip-item"><div class="icon">📚</div><p>Book Binding</p></div>
+      <div class="strip-item"><div class="icon">🗂️</div><p>Office Supplies</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- URGENCY -->
+<section class="urgency-section">
+  <h2>Need It <span>Urgently?</span><br>We're Ready Now.</h2>
+  <p>Printing deadlines can't wait. Whether it's a last-minute presentation, urgent passport photo, or an emergency CV — we deliver fast, every time.</p>
+  <a href="tel:+8801689851306" class="main-call-btn" style="font-size:22px;padding:16px 36px">📞 01689-851306</a>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section">
+  <div class="reviews-inner">
+    <h2>⭐ Real Customer Reviews</h2>
+    <div class="reviews-grid">
+      <div class="r-card">
+        <div class="r-stars">★★★★★</div>
+        <p class="r-text">"Professional CV Writing and Digital Printing service — best in Banani! International standard CV made in very short time. Five star rating worthy!"</p>
+        <div class="r-author">Al-Habibur Rahman · Local Guide</div>
+      </div>
+      <div class="r-card">
+        <div class="r-stars">★★★★★</div>
+        <p class="r-text">"Best place for passport scanning in Banani Super Market. Excellent service and operator's behavior was wonderful. Fair price!"</p>
+        <div class="r-author">Tajul Islam · Local Guide</div>
+      </div>
+      <div class="r-card">
+        <div class="r-stars">★★★★★</div>
+        <p class="r-text">"High Quality Inkjet Printing service. Perfect color and excellent quality printing. Highly recommended!"</p>
+        <div class="r-author">Saju Begum · Verified Customer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location-section">
+  <h2>📍 Find Us at Banani Super Market</h2>
+  <div class="location-details">
+    <div class="loc-row"><span class="icon">🏪</span><span>Shop #10, Gate #09, Banani Super Market</span></div>
+    <div class="loc-row"><span class="icon">📍</span><span>44 Kemal Ataturk Ave, Banani, Dhaka 1213</span></div>
+    <div class="loc-row"><span class="icon">🕐</span><span>Open Daily · Closes 9 PM</span></div>
+    <div class="loc-row"><span class="icon">🗺️</span><a href="https://maps.google.com/?cid=16174496171923140335" target="_blank" style="color:var(--accent);text-decoration:none">View on Google Maps →</a></div>
+  </div>
+  <a href="tel:+8801689851306" class="main-call-btn" style="font-size:20px;padding:16px 36px">📞 Call: 01689-851306</a>
+</section>
+
+<!-- BOTTOM CTA -->
+<div class="bottom-cta">
+  <h2>Call Now &amp; Get It Done Today</h2>
+  <p>Our operator Md. Alauddin is ready to help you. Call or walk in — we deliver fast, quality results every time.</p>
+  <a href="tel:+8801689851306" class="big-call-btn">📞 01689-851306</a>
+</div>
+
+<footer>
+  <p>© 2026 Banani Digital Shop & Office Supplies · Shop #10, Gate #09, Banani Super Market, Dhaka 1213 · <a href="index.html">Main Website</a></p>
+</footer>
+
+<!-- MOBILE FIXED CALL BAR -->
+<div class="float-call">
+  <a href="tel:+8801689851306">📞 TAP TO CALL: 01689-851306</a>
+</div>
+
+</body>
+</html>
